@@ -32,7 +32,7 @@ Deploy GNN inference using ROCm-enabled PyTorch builds on AMD GPUs.
 Accelerate CPU inference on EPYC using ZenDNN backend for PyTorch.
 
 ### AOMP
-Compile Go proxy and Python dependencies with AMD Optimizing C/C++ Compiler for low-latency performance.
+Python dependencies with AMD Optimizing C/C++ Compiler for low-latency performance.
 
 ---
 
