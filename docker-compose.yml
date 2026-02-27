@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+
+  proxy:
+    build: ./proxy
+    ports:
+      - "8080:8080"
+    depends_on:
+      - gnn
+      - ghost
+
+  gnn:
+    build: ./gnn
+    ports:
+      - "8001:8001"
+
+  ghost:
+    build: ./ghost
+    ports:
+      - "8002:8002"
+
+  patch:
+    build: ./patch
+    ports:
+      - "8003:8003"
